@@ -1,0 +1,25 @@
+.hero {
+  color: var(--color-light);
+}
+
+.hero__title {
+  font-size: clamp(30px, 5vw, 70px);
+  font-weight: 700;
+  text-align: center;
+}
+
+.hero__title-accent {
+  color: var(--color-hover);
+}
+
+.hero__button {
+  padding: var(--button-padding);
+  border-radius: var(--button-radius);
+  background-color: var(--color-accent);
+  transition: var(--transition-time);
+}
+
+.hero__button:hover {
+  background-color: var(--color-hover);
+  color: var(--color-dark);
+}

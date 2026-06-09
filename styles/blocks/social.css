@@ -1,0 +1,37 @@
+.social {
+  padding-bottom: calc(var(--gap) * 2);
+  background-image: linear-gradient(to top, var(--color-shadow), var(--color-light) 90%);
+}
+
+.social__title {
+  margin-bottom: var(--gap);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-align: center;
+}
+
+.social__links {
+  display: flex;
+  justify-content: center;
+  gap: var(--gap);
+}
+
+.social__link {
+  width: 100px;
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-light);
+  border-radius: 50%;
+}
+
+.social__link svg {
+  fill: var(--color-accent);
+  transition: var(--transition-time);
+}
+
+.social__link:hover svg {
+  fill: var(--color-hover);
+}

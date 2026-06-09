@@ -1,0 +1,252 @@
+@media(max-width:1200px) {
+  .header__menu {
+    display: block;
+  }
+
+  .header__menu-item--active {
+    transition: var(--transition-time);
+    background-color: var(--color-dark);
+  }
+
+  .header__menu-item--active:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .header__menu-item--active:nth-child(2) {
+    opacity: 0;
+  }
+
+  .header__menu-item--active:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  .header__list {
+    position: fixed;
+    padding: calc(var(--gap) / 2);
+    width: 50vw;
+    top: 0;
+    right: -100%;
+    flex-direction: column;
+    z-index: 2;
+    gap: var(--gap);
+    background-color: var(--color-light);
+    color: var(--color-accent);
+    transition: var(--transition-time);
+  }
+
+  .header__list--active {
+    right: 0;
+  }
+
+  .header__form {
+    flex-grow: 1;
+    justify-content: center;
+  }
+}
+
+@media(max-width:992px) {
+  .mobile {
+    background-image: none;
+  }
+}
+
+@media(max-width:768px) {
+  .faq__grid,
+  .premium__grid {
+    display: none;
+  }
+
+  .panel__title {
+    max-width: 70%;
+  }
+
+  .footer__main {
+    margin-bottom: var(--gap);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    justify-items: left;
+  }
+
+  .footer__rights {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--small-gap);
+  }
+
+  .footer__qiuck-links, 
+  .footer__guides {
+    justify-self: center;
+  }
+
+  .footer__info {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .footer__qiuck-links {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+
+  .footer__guides {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+
+  .footer__reach {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+}
+
+@media(max-width:400px) {
+  .main {
+    gap: var(--gap);
+  }
+
+  header {
+    padding: calc(var(--gap) / 2);
+  }
+
+  .header__logo {
+    flex-grow: 0;
+  }
+
+  .header__logo img {
+    width: 100px;
+  }
+
+  .header__nav {
+    justify-content: space-between;
+    gap: var(--gap);
+  }
+
+  .header__label {
+    display: none;
+  }
+
+  .header__search {
+    margin-right: 0;
+    width: 20px;
+  }
+
+  .header__login {
+    display: none;
+  }
+  
+  .header__form {
+    padding-right: calc(var(--gap) * 2);
+  }
+
+  .stories__card-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .stories__card {
+    width: 100%;
+    height: fit-content;
+  }
+
+  .footer__main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  footer {
+    padding-top: var(--gap);
+  }
+
+  .footer__rights {
+    flex-direction: column-reverse;
+    gap: var(--gap);
+  }
+
+  .footer__social-img {
+    width: 40px;
+  }
+
+  .footer__title {
+    margin-bottom: var(--gap);
+  }
+
+  .footer__rights-list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .footer__rights-item:nth-child(odd)::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 15px;
+    right: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--color-light);
+  }
+
+  .footer__rights-item:nth-child(even)::before {
+    width: 0;
+    height: 0;
+  }
+}
+
+@media(max-width: 320px) {
+  :root {
+    --gap: 20px;
+  }
+
+  .swiper {
+    height: 100vh;
+  }
+
+  .swiper-horizontal>.swiper-pagination-bullets, .swiper-pagination-bullets.swiper-pagination-horizontal, .swiper-pagination-custom, .swiper-pagination-fraction {
+    top: 95%;
+  }
+  
+  .faq {
+    padding-bottom: calc(var(--gap) * 2);
+  }
+
+  .faq__inner {
+    flex-direction: column;
+  }
+
+  .faq__inner img {
+    display: none;
+  }
+
+  .faq__link {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .premium__inner {
+    flex-direction: column-reverse;
+  }
+
+  .premium__inner img {
+    display: none;
+  }
+
+  .premium__link {
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .stories__card-text {
+    padding-left: 30px;
+  }
+
+  .google-play {
+    margin-right: 15px;
+  }
+
+  .social__link {
+    width: 80px;
+    aspect-ratio: 1;
+  }
+}

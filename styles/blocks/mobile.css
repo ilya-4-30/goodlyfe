@@ -1,0 +1,27 @@
+.mobile {
+  padding-top: calc(var(--gap) * 2);
+  padding-bottom: calc(var(--gap) * 2);
+  background-color: var(--color-accent);
+  color: var(--color-light);
+  background-image: url('../../images/mobile-phones.png');
+  background-repeat: no-repeat;
+  background-size: auto;
+  background-position: 100% 100%;
+}
+
+.mobile__title {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.mobile__text {
+  margin-bottom: var(--gap);
+  max-width: 440px;
+  line-height: 37px;
+}
+
+.mobile__download {
+  margin-bottom: calc(var(--gap) / 2);
+  display: block;
+  opacity: 0.6;
+}

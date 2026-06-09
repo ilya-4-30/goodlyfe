@@ -1,0 +1,15 @@
+:root {
+  --color-light: #ffffff;
+  --color-dark: #000000;
+  --color-accent: #e43071;
+  --color-hover:#FFC1D8;
+  --color-shadow: rgb(211, 208, 208);
+
+  --button-radius: 40px;
+  --button-padding: 16px 60px;
+
+  --gap: 40px;
+  --section-gap: 70px;
+  --small-gap: 10px;
+  --transition-time: 0.5s;
+}

@@ -1,0 +1,70 @@
+.stories {
+  padding-top: var(--gap);
+  background-image: linear-gradient(to bottom, var(--color-hover), var(--color-light) 90%);
+}
+
+.stories__title {
+  max-width: 420px;
+  font-size: clamp(26px, 5vw, 48px);
+  font-weight: 600;
+}
+
+.stories__text {
+  font-size: 18px;
+}
+
+.stories__card-wrapper {
+  padding-bottom: 10px;
+  margin-top: var(--gap);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+  overflow-x: scroll;
+}
+
+.stories__card {
+  width: 440px;
+  padding: var(--gap);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  border-radius: 10px;
+  background-color: var(--color-light);
+  box-shadow: 4px 4px 5px var(--color-shadow);
+}
+
+.stories__card-title {
+  font-size: clamp(26px, 5vw, 38px);
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.stories__card-text {
+  padding-left: var(--gap);
+  font-size: 18px;
+  background-image: url('../../images/icons/quote.svg');
+  background-repeat: no-repeat;
+  background-position: left top;
+  flex-grow: 1;
+}
+
+.stories__author {
+  display: grid;
+  grid-template-columns: 60px auto;
+  grid-template-rows: repeat(2, 1fr);
+  column-gap: var(--gap);
+}
+
+.stories__author-img {
+  grid-row: 1 / 3;
+}
+
+.stories__author-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stories__author-info {
+  font-size: 14px;
+  color: #969BAB;
+}

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goodlyfe</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/utils.css" />
+
+    <link rel="stylesheet" href="./styles/blocks/header.css" />
+    <link rel="stylesheet" href="./styles/blocks/footer.css" />
+    <link rel="stylesheet" href="./styles/blocks/hero.css" />
+    <link rel="stylesheet" href="./styles/blocks/faq.css" />
+    <link rel="stylesheet" href="./styles/blocks/panel.css" />
+    <link rel="stylesheet" href="./styles/blocks/premium.css" />
+    <link rel="stylesheet" href="./styles/blocks/stories.css" />
+    <link rel="stylesheet" href="./styles/blocks/mobile.css" />
+    <link rel="stylesheet" href="./styles/blocks/social.css" />
+
+    <link rel="stylesheet" href="./styles/media.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav class="header__nav">
+          <a href="index.html" class="header__logo">
+            <img src="./images/icons/logo.svg" alt="Логотип Goodlyfe" />
+          </a>
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="#" class="header__link">Classes</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Timetable</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Clubs</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Nutrition</a>
+            </li>
+            <li class="header__item">
+              <a href="#" class="header__link">Free Trial</a>
+            </li>
+          </ul>
+          <form action="" class="header__form">
+            <label for="search" class="header__label">
+              <input id="search" type="search" class="header__search" placeholder="Search" />
+              <button class="header__search-btn">
+                <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect
+                    y="17.1267"
+                    width="8.81988"
+                    height="3"
+                    rx="1.5"
+                    transform="rotate(-44 0 17.1267)"
+                    fill="white" />
+                  <circle cx="12.2593" cy="7.86161" r="6.36161" stroke="white" stroke-width="3" />
+                </svg>
+              </button>
+            </label>
+            <input type="button" class="header__login" value="Login" />
+          </form>
+          <button for="menu" class="header__menu">
+            <span class="header__menu-item"></span>
+            <span class="header__menu-item"></span>
+            <span class="header__menu-item"></span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="swiper">
+          <div class="container swiper__inner">
+            <h1 class="hero__title">Welcome to Good<span class="hero__title-accent">lyfe</span> Gyms</h1>
+            <button class="hero__button">See the benefits</button>
+          </div>
+          <div class="swiper-wrapper">
+            <div class="swiper-slide hero__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-hero/slide-1-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-hero/slide-1-1280.jpg" />
+                <img class="image-slide" src="./images/slider-hero/slide-1.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide hero__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-hero/slide-2-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-hero/slide-2-1280.jpg" />
+                <img class="image-slide" src="./images/slider-hero/slide-2.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide hero__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-hero/slide-3-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-hero/slide-3-1280.jpg" />
+                <img class="image-slide" src="./images/slider-hero/slide-3.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide hero__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-hero/slide-4-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-hero/slide-4-1280.jpg" />
+                <img class="image-slide" src="./images/slider-hero/slide-4.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide hero__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-hero/slide-5-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-hero/slide-5-1280.jpg" />
+                <img class="image-slide" src="./images/slider-hero/slide-5.jpg" alt="" />
+              </picture>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+      <section class="faq">
+        <div class="container faq__inner">
+          <div class="faq__grid">
+            <img class="faq__grid-item-first" src="./images/faq-male.jpg" alt="" />
+            <img class="faq__grid-item-second" src="./images/faq-female.jpg" alt="" />
+          </div>
+          <div class="faq__info">
+            <h2 class="faq__title">Meet your new body</h2>
+            <p class="faq__text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget lectus urna. Nulla magna tortor,
+              bibendum in molestie sed, gravida nec felis. Sed id egestasegestas risus, ut imperdiet augue.
+            </p>
+            <a href="#" class="faq__link">View the FAQ</a>
+          </div>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="swiper">
+          <div class="container swiper__inner">
+            <h2 class="panel__title">Become more than you are.</h2>
+            <p class="panel__text">Staying active is great fun and keeps you healthy. Check out how you can join in.</p>
+            <button class="panel__button">Let’s do it!</button>
+          </div>
+          <div class="swiper-wrapper">
+            <div class="swiper-slide panel__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-panel/slide-1-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-panel/slide-1-1280.jpg" />
+                <img class="image-slide" src="./images/slider-panel/slide-1.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide panel__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-panel/slide-2-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-panel/slide-2-1280.jpg" />
+                <img class="image-slide" src="./images/slider-panel/slide-2.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide panel__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-panel/slide-3-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-panel/slide-3-1280.jpg" />
+                <img class="image-slide" src="./images/slider-panel/slide-3.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide panel__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-panel/slide-4-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-panel/slide-4-1280.jpg" />
+                <img class="image-slide" src="./images/slider-panel/slide-4.jpg" alt="" />
+              </picture>
+            </div>
+            <div class="swiper-slide panel__slide">
+              <picture>
+                <source media="(max-width:640px)" src="./images/slider-panel/slide-5-640.jpg" />
+                <source media="(max-width:1280px)" src="./images/slider-panel/slide-5-1280.jpg" />
+                <img class="image-slide" src="./images/slider-panel/slide-5.jpg" alt="" />
+              </picture>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+      <section class="premium">
+        <div class="container premium__inner">
+          <div class="premium__info">
+            <h2 class="premium__title">Premium Facilities</h2>
+            <p class="premium__text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget lectus urna. Nulla magna tortor,
+              bibendum in molestie sed, gravida nec felis. Sed id egestasegestas risus, ut imperdiet augue.
+            </p>
+            <a href="#" class="premium__link">Learn more</a>
+          </div>
+          <div class="premium__grid">
+            <img class="premium__item-first" src="./images/premium-room.jpg" alt="" />
+            <img class="premium__item-second" src="./images/premium-weights.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="stories">
+        <div class="container stories__inner">
+          <h2 class="stories__title">Real Stories from Real Customers</h2>
+          <p class="stories__text">Be inspired with these experiences.</p>
+          <div class="stories__card-wrapper">
+            <div class="stories__card">
+              <h3 class="stories__card-title">3Kg lost!</h3>
+              <p class="stories__card-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget lectus urna. Nulla magna tortor,
+                bibendum in mo.
+              </p>
+              <div class="stories__author">
+                <img src="./images/avatars/james-john.png" alt="James John" class="stories__author-img" />
+                <h4 class="stories__author-name">James John</h4>
+                <span class="stories__author-info">Mother of two</span>
+              </div>
+            </div>
+            <div class="stories__card">
+              <h3 class="stories__card-title">17Kg lost!</h3>
+              <p class="stories__card-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget lectus urna. Nulla magna tortor,
+                bibendum in molestie sed, gravida nec felis. Sed id egestasegestas risu.
+              </p>
+              <div class="stories__author">
+                <img src="./images/avatars/mary-patricia.png" alt="Mary Patricia" class="stories__author-img" />
+                <h4 class="stories__author-name">Mary Patricia</h4>
+                <span class="stories__author-info">Mother of two</span>
+              </div>
+            </div>
+            <div class="stories__card">
+              <h3 class="stories__card-title">43Kg lost!</h3>
+              <p class="stories__card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="stories__author">
+                <img src="./images/avatars/robert-michael.png" alt="Robert Michael" class="stories__author-img" />
+                <h4 class="stories__author-name">Robert Micheal</h4>
+                <span class="stories__author-info">Mother of two</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mobile">
+        <div class="container">
+          <h2 class="mobile__title">Don’t forget our app</h2>
+          <p class="mobile__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus eget lectus urna. Nulla magna tortor,
+            bibendum in molestie sed, gravida nec felis. Sed id egestasegestas risus, ut imperdiet augue.
+          </p>
+          <span class="mobile__download">Download now:</span>
+          <a href="#" class="mobile__link google-play">
+            <img src="./images/icons/google-play.svg" alt="Google Play" />
+          </a>
+          <a href="#" class="mobile__link app-store">
+            <img src="./images/icons/app-store.svg" alt="App Store" />
+          </a>
+        </div>
+      </section>
+      <section class="social">
+        <div class="container">
+          <h2 class="social__title">Social</h2>
+          <div class="social__links">
+            <a href="#" class="social__link">
+              <svg width="15" height="30" viewBox="0 0 15 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M9.70881 29.945V16.2858H14.1189L14.7792 10.9624H9.70881V7.5637C9.70881 6.02247 10.1204 4.97207 12.2464 4.97207L14.9578 4.97088V0.209736C14.4887 0.144978 12.8793 0 11.0068 0C7.09767 0 4.42131 2.48075 4.42131 7.03665V10.9624H0V16.2858H4.42131V29.945H9.70881Z" />
+              </svg>
+            </a>
+            <a href="#" class="social__link">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 50 50"
+                width="50px"
+                height="50px"
+                fill-rule="evenodd">
+                <path
+                  fill-rule="evenodd"
+                  d="M 13 5 L 16 14 L 16 20 L 18 20 L 18 14 L 21 5 L 19 5 L 17 11 L 15 5 Z M 24 9 C 22.933594 9 22.410156 9.167969 21.757813 9.703125 C 21.132813 10.230469 20.960938 10.636719 21 12 L 21 17 C 21 17.996094 21.164063 18.652344 21.765625 19.234375 C 22.390625 19.816406 22.980469 20 24 20 C 25.066406 20 25.648438 19.816406 26.25 19.234375 C 26.875 18.675781 27 17.996094 27 17 L 27 12 C 27 11.117188 26.84375 10.28125 26.238281 9.722656 C 25.613281 9.148438 24.96875 9 24 9 Z M 29 9 L 29 18 C 29 18.972656 29.980469 20 31 20 C 32.019531 20 32.558594 19.488281 33 19 L 33 20 L 35 20 L 35 9 L 33 9 L 33 17 C 32.988281 17.683594 32.183594 18 32 18 C 31.792969 18 31 17.957031 31 17 L 31 9 Z M 24 11 C 24.300781 11 25 10.996094 25 12 L 25 17 C 25 17.96875 24.324219 18 24 18 C 23.699219 18 23 17.988281 23 17 L 23 12 C 23 11.183594 23.433594 11 24 11 Z M 10 22 C 6.40625 22 4 24.382813 4 28 L 4 37.5 C 4 41.117188 6.40625 44 10 44 L 40 44 C 43.59375 44 46 41.617188 46 38 L 46 28 C 46 24.382813 43.59375 22 40 22 Z M 12 26 L 18 26 L 18 28 L 16 28 L 16 40 L 14 40 L 14 28 L 12 28 Z M 26 26 L 28 26 L 28 30 C 28.230469 29.640625 28.574219 29.355469 28.902344 29.195313 C 29.222656 29.03125 29.546875 28.9375 29.875 28.9375 C 30.523438 28.9375 31.03125 29.171875 31.378906 29.609375 C 31.726563 30.050781 32 30.636719 32 31.5 L 32 37.5 C 32 38.242188 31.75 38.703125 31.421875 39.097656 C 31.101563 39.492188 30.621094 39.992188 30 40 C 28.949219 40.011719 28.386719 39.449219 28 39 L 28 40 L 26 40 Z M 18 29 L 20 29 L 20 37 C 20 37.230469 20.269531 38.007813 21 38 C 21.8125 37.992188 21.820313 37.234375 22 37 L 22 29 L 24 29 L 24 40 L 22 40 L 22 39 C 21.628906 39.4375 21.4375 39.574219 21.019531 39.78125 C 20.605469 40.015625 20.183594 40 19.792969 40 C 19.308594 40 18.757813 39.5625 18.5 39.234375 C 18.269531 38.933594 18 38.625 18 38 Z M 36.199219 29 C 37.148438 29 37.816406 29.203125 38.320313 29.734375 C 38.835938 30.265625 39 30.886719 39 31.886719 L 39 35 L 35 35 L 35 36.546875 C 35 37.105469 35.074219 37.460938 35.21875 37.671875 C 35.355469 37.902344 35.632813 38.003906 36 38 C 36.40625 37.996094 36.664063 37.914063 36.800781 37.730469 C 36.941406 37.566406 37 37.101563 37 36.5 L 37 36 L 39 36 L 39 36.59375 C 39 37.683594 38.914063 38.496094 38.375 39.027344 C 37.867188 39.585938 37.074219 39.84375 36.035156 39.84375 C 35.085938 39.84375 34.34375 39.5625 33.8125 38.984375 C 33.28125 38.40625 33.003906 37.613281 33.003906 36.59375 L 33.003906 31.886719 C 33.003906 30.980469 33.320313 30.308594 33.902344 29.710938 C 34.371094 29.230469 35.25 29 36.199219 29 Z M 29 30.5 C 28.449219 30.5 28.007813 30.996094 28 31.5 L 28 37.5 C 28.007813 37.789063 28.449219 38 29 38 C 29.550781 38 30 37.574219 30 37.023438 L 30 32 C 30 31 29.550781 30.5 29 30.5 Z M 36 31 C 35.449219 31 35.007813 31.464844 35 32 L 35 33 L 37 33 L 37 32 C 37 31.386719 36.550781 31 36 31 Z" />
+              </svg>
+            </a>
+            <a href="#" class="social__link">
+              <?xml version="1.0"?><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 30 30"
+                width="50px"
+                height="50px">
+                <path
+                  d="M 9.9980469 3 C 6.1390469 3 3 6.1419531 3 10.001953 L 3 20.001953 C 3 23.860953 6.1419531 27 10.001953 27 L 20.001953 27 C 23.860953 27 27 23.858047 27 19.998047 L 27 9.9980469 C 27 6.1390469 23.858047 3 19.998047 3 L 9.9980469 3 z M 22 7 C 22.552 7 23 7.448 23 8 C 23 8.552 22.552 9 22 9 C 21.448 9 21 8.552 21 8 C 21 7.448 21.448 7 22 7 z M 15 9 C 18.309 9 21 11.691 21 15 C 21 18.309 18.309 21 15 21 C 11.691 21 9 18.309 9 15 C 9 11.691 11.691 9 15 9 z M 15 11 A 4 4 0 0 0 11 15 A 4 4 0 0 0 15 19 A 4 4 0 0 0 19 15 A 4 4 0 0 0 15 11 z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer__main">
+          <section class="footer__section footer__info">
+            <a href="index.html" class="footer__logo">
+              <img src="./images/icons/logo.svg" alt="Логотип" class="footer__logo-img" />
+            </a>
+            <p class="footer__text">
+              Lorem ipsum dolor amet, consectetur adipiscing elit. Eget nisl nunc quam ac sed turpis volutpat. Cursus
+              sed massa non nisi, placerat.
+            </p>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link">
+                <img src="./images/icons/social/instagram.svg" alt="Логотип Instagram" class="footer__social-img" />
+              </a>
+              <a href="#" class="footer__social-link">
+                <img src="./images/icons/social/dribbble.svg" alt="Логотип Dribble" class="footer__social-img" />
+              </a>
+              <a href="#" class="footer__social-link">
+                <img src="./images/icons/social/twitter.svg" alt="Логотип Twitter" class="footer__social-img" />
+              </a>
+              <a href="#" class="footer__social-link">
+                <img src="./images/icons/social/youtube.svg" alt="Логотип YouTube" class="footer__social-img" />
+              </a>
+            </div>
+          </section>
+          <section class="footer__section footer__qiuck-links">
+            <h3 class="footer__title">Quick Links</h3>
+            <nav class="footer__nav">
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Classes</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Timetable</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Clubs</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Nutrition</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Free Trial</a>
+                </li>
+              </ul>
+            </nav>
+          </section>
+          <section class="footer__section footer__guides">
+            <h3 class="footer__title">Guides</h3>
+            <nav class="footer__nav">
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Weight Loss</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Strength Gain</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Crossfit</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Washbaord Abs</a>
+                </li>
+                <li class="footer__item">
+                  <a href="#" class="footer__link">Dieting</a>
+                </li>
+              </ul>
+            </nav>
+          </section>
+          <section class="footer__section footer__reach">
+            <h3 class="footer__title">Reach us</h3>
+            <address class="footer__address">
+              <ul class="footer__list">
+                <li class="footer__item-mail">
+                  <a href="mailto:admin@goodlyfe.co" class="footer__link"> admin@goodlyfe.co </a>
+                </li>
+                <li class="footer__item-tel">
+                  <a href="tel:+889876543210" class="footer__link"> +88 98765 43210 </a>
+                </li>
+                <li class="footer__item-location">90210 Beverly Hills California USA</li>
+              </ul>
+            </address>
+          </section>
+        </div>
+        <div class="footer__rights">
+          <p class="footer__rights-text">&#169; 2020 GoodLyfe. All rights reserved</p>
+          <ul class="footer__rights-list">
+            <li class="footer__rights-item">
+              <a href="#" class="footer__link"> Terms & Conditions </a>
+            </li>
+            <li class="footer__rights-item">
+              <a href="#" class="footer__link"> Privacy Policy </a>
+            </li>
+            <li class="footer__rights-item">
+              <a href="#" class="footer__link"> Sitemap </a>
+            </li>
+            <li class="footer__rights-item">
+              <a href="#" class="footer__link"> Disclaimer </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
